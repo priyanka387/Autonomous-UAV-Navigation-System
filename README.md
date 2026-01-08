@@ -243,13 +243,7 @@ You are free to use, modify and distribute this software for research and develo
 
 ## Contact
 
-**Ajinkya Patil** 
 
-B.Tech – Artificial Intelligence & Robotics  
-
-Email: ajinkyapatilckl@gmail.com  
-
-GitHub: https://github.com/Ajinkya-001
 
 
 
